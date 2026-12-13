@@ -1,0 +1,18 @@
+# 記録データ(SQLite本体とWALモードの付随ファイル)
+*.db
+*.db-wal
+*.db-shm
+*.csv
+
+# Python
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# エディタ・OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

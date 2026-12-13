@@ -1,0 +1,6 @@
+# 作者の実機(Raspberry Pi Zero 2 W、Python 3.13.5)で 2026-12-07 に確認したバージョン
+bleak==2.1.1
+fastapi==0.136.1
+uvicorn==0.46.0
+# numpy は logger.py の平均計算で使用。実機のバージョンは未確認
+numpy

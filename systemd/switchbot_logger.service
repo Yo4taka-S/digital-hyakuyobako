@@ -1,0 +1,23 @@
+[Unit]
+Description=SwitchBot Temperature and Humidity Logger Service
+# Bluetoothサービスとネットワークが準備できてから起動する
+After=bluetooth.target network-online.target
+Wants=bluetooth.target
+
+[Service]
+# 実行するユーザー（デフォルトはpi）
+User=pi
+# 作業ディレクトリ
+WorkingDirectory=/home/pi/digital-hyakuyobako
+# 仮想環境のPythonパスを直接指定して実行
+ExecStart=/home/pi/digital-hyakuyobako/env/bin/python /home/pi/digital-hyakuyobako/logger.py
+# プログラムがクラッシュした場合、5秒後に再起動する
+Restart=always
+RestartSec=10
+# 標準出力とエラー出力をシステムログに送る
+StandardOutput=inherit
+StandardError=inherit
+
+[Install]
+# OSのマルチユーザーモード（通常の起動状態）で有効化する
+WantedBy=multi-user.target
