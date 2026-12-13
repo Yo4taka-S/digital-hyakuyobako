@@ -42,8 +42,10 @@ Raspberry Pi Zero 2 W で SwitchBot の温湿度計2台(屋内・屋外)の Blue
 
 systemd の設定ファイルは `/home/pi/digital-hyakuyobako` に置く前提で書いています。
 
+本と同じ版を使う場合は、`git clone` に `--branch book-v1.0` を付けてください。付けない場合は最新版を取ってきます。
+
 ```sh
-git clone https://github.com/<ユーザー名>/<リポジトリ名>.git /home/pi/digital-hyakuyobako
+git clone https://github.com/Yo4taka-S/digital-hyakuyobako.git /home/pi/digital-hyakuyobako
 cd /home/pi/digital-hyakuyobako
 python3 -m venv env
 env/bin/pip install -r requirements.txt
